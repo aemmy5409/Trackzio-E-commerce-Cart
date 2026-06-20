@@ -31,6 +31,7 @@ npm start      # production (runs compiled dist/app.js)
 ```
 
 The server starts on `http://localhost:3000` by default.
+The swagger docs starts on `http://localhost:3000/api/docs` by default.
 
 ### Environment Variables
 
